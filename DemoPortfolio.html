@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="x-UA-compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Portfolio - No JS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+ <link rel="stylesheet" href="./DemoPortfolio.css">
+</head>
+<body>
+<!-- Navbar -->
+<header id="navbar"> 
+    <a href="#" class="logo">Yahya.</a>
+    
+    <!-- Hidden checkbox for hamburger menu toggle -->
+    <input type="checkbox" id="menu-toggle">
+    
+    <!-- Hamburger Menu Icon -->
+    <label for="menu-toggle" class="hamburger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+    
+    <nav class="navbar-links">
+    <a href="#welcome-section" style="--i:1;">Home</a>
+    <a href="#skills" style="--i:2;">Skills</a>
+    <a href="#projects" style="--i:3;">Projects</a>
+    <a href="#contact" style="--i:4;">Contact</a>
+</nav>
+</header>
+
+<!-- Welcome Section -->
+<section id="welcome-section">
+    <div class="home-content">
+        <h1>Hi I'm Yahya.A</h1>
+        <h3>Frontend Developer</h3>
+        <p>I'm Yahya.A, a passionate frontend developer specializing in creating beautiful and functional web experiences using HTML and CSS.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+    <div class="home-img">
+        <div class="glowing-circle">
+            <span></span>
+            <span></span>
+            <div class="image">
+                <img src="./images/Desktop.jpg" alt="Developer working on laptop">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>HTML5</h3>
+            <ul class="skill-list">
+                <li><i class="fa-brands fa-html5"></i> Semantic HTML</li>
+                <li><i class="fa-solid fa-code"></i> Clean Structure</li>
+                <li><i class="fa-solid fa-table-cells-large"></i> Forms & Tables</li>
+                <li><i class="fa-solid fa-mobile-screen"></i> Accessibility</li>
+            </ul>
+        </div>
+        <div class="skill-card">
+            <h3>CSS3</h3>
+            <ul class="skill-list">
+                <li><i class="fa-brands fa-css3-alt"></i> Flexbox & Grid</li>
+                <li><i class="fa-solid fa-palette"></i> Animations & Transitions</li>
+                <li><i class="fa-solid fa-mobile"></i> Responsive Design</li>
+                <li><i class="fa-solid fa-layer-group"></i> CSS Variables</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-container">
+        <div class="project-tile">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1131&q=80" alt="Survey Form">
+            </div>
+            <div class="project-content">
+                <h3>Survey Form</h3>
+                <p>A responsive survey form with various input types and validation, built with HTML and CSS.</p>
+                <div class="project-links">
+                    <a href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-tile">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1589652717521-10c0d092dea9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Tribute Page">
+            </div>
+            <div class="project-content">
+                <h3>Tribute Page</h3>
+                <p>A tribute page dedicated to an inspiring figure, featuring a clean layout and responsive design.</p>
+                <div class="project-links">
+                    <a href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-tile">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1581276879432-15e50529f34b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Technical Documentation">
+            </div>
+            <div class="project-content">
+                <h3>Technical Documentation</h3>
+                <p>A comprehensive technical documentation page with a sidebar navigation and code examples.</p>
+                <div class="project-links">
+                    <a href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-tile">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Product Landing Page">
+            </div>
+            <div class="project-content">
+                <h3>Product Landing Page</h3>
+                <p>A modern product landing page with call-to-action sections and responsive design.</p>
+                <div class="project-links">
+                    <a href="#"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Let's Work Together</h3>
+            <p>I'm available for freelance work and full-time positions. Feel free to reach out if you have a project in mind or just want to say hello!</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>yhyeeee45@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+251915098028</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Addis Ababa, ETHIOPIA</span>
+                </div>
+            </div>
+            
+            <div class="contact-sci">
+                <a href="#" id="profile-link" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" id="profile-link" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" id="profile-link" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" id="profile-link" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form>
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="copyright">
+        <p>&copy; 2025 Yahya.A. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+</html>
